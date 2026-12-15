@@ -1,4 +1,4 @@
-# Dashboard Full Stack — Flask + Next.js
+# Dashboard KPI Full Stack — Flask + Next.js
 
 Terceira versão do dashboard de KPIs, agora **realmente full stack**: uma API em **Flask** calcula os indicadores a partir do CSV e um front em **Next.js** consome os dados via `fetch`.
 
